@@ -1,0 +1,13 @@
+{
+  "source_video": "assets/source.mp4",
+  "reference_images": [],
+  "project_root": "output-project",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "render_workers": 3,
+  "style_direction": "多风格动态新闻图解",
+  "make_motion_cover": true,
+  "font_family": "Microsoft YaHei",
+  "whisper_model": "small"
+}

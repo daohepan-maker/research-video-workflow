@@ -20,7 +20,7 @@
 ## 安装
 
 ```powershell
-git clone https://github.com/<your-name>/research-video-workflow.git
+git clone https://github.com/daohepan-maker/research-video-workflow.git
 # 将 research-video-workflow 文件夹放到 Codex skills 目录
 $env:DASHI_HOME = "你的 dashi-animationstyle 路径"
 $env:CHROME_PATH = "你的 Chrome 路径"
